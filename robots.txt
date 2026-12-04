@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ericsouthey07-arch.github.io/pristine-ora/sitemap.xml
