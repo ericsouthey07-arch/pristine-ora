@@ -8,13 +8,13 @@ A one-page, mobile-first website. No database or server needed, so it can be hos
 - `sitemap.xml`, `robots.txt`: help Google find and index the site.
 
 ## How bookings work
-The customer picks services, a date, a time slot, their address and contact details. The site then builds a ready-made message and opens WhatsApp (073 182 2502) or email (pristineora@gmail.com) with it filled in. The customer taps Send, and the owner receives the booking directly. Nothing is stored on a server and there is no cost.
+The customer picks services, a date, a time slot, their address, name, phone and email, then taps "Send booking request". The site sends the booking straight to pristineoracleaning@gmail.com through FormSubmit (formsubmit.co, free, no server). The email's reply-to is the customer, so pressing Reply in Gmail sends the quote straight to them. If the send fails, the customer is shown a "Send by email" button instead.
 
-Possible upgrade later: a free form service (for example Formspree or Web3Forms) so bookings also arrive by email automatically without the customer pressing Send.
+**One-time activation:** the first booking sent from the live site makes FormSubmit email pristineoracleaning@gmail.com an "Activate Form" link. Until that link is clicked, bookings are not delivered. After activation, FormSubmit may offer a random alias for the email address; it can replace the address in the fetch URL in index.html to hide it from spam bots.
 
 ## Confirmed details (4 Dec 2026)
 - Address: 10324 Ndlovu Street, Tembisa (Gauteng). Hours 07:00 to 18:00, 7 days a week.
-- Pricing and payment: no prices on the site. The owner receives each booking and sends a quote with payment details by email or WhatsApp.
+- Pricing and payment: no prices on the site. The owner receives each booking and sends a quote with payment details by email.
 - Social: Facebook and Instagram pages called "Pristine_ORA Cleaning". The correct spelling is Pristine with an i.
 
 ## Still needed

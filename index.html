@@ -40,7 +40,7 @@
   "logo": "https://pristineoracleaning.co.za/images/logo.jpg",
   "image": "https://pristineoracleaning.co.za/images/og-image.jpg",
   "telephone": "+27722132477",
-  "email": "pristineora@gmail.com",
+  "email": "pristineoracleaning@gmail.com",
   "contactPoint": [
     {"@type": "ContactPoint", "telephone": "+27722132477", "contactType": "customer service", "areaServed": "ZA", "availableLanguage": ["English"]},
     {"@type": "ContactPoint", "telephone": "+27731822502", "contactType": "reservations", "description": "WhatsApp bookings"}
@@ -334,7 +334,7 @@ footer .legal{display:block}
       <div class="quick">
         <a href="tel:+27722132477"><svg width="16" height="16" style="vertical-align:-2px"><use href="#i-phone"/></svg> 072 213 2477</a>
         <a href="https://wa.me/27731822502" target="_blank" rel="noopener"><svg width="16" height="16" style="vertical-align:-3px"><use href="#i-wa"/></svg> 073 182 2502</a>
-        <a href="mailto:pristineora@gmail.com"><svg width="16" height="16" style="vertical-align:-3px"><use href="#i-mail"/></svg> pristineora@gmail.com</a>
+        <a href="mailto:pristineoracleaning@gmail.com"><svg width="16" height="16" style="vertical-align:-3px"><use href="#i-mail"/></svg> pristineoracleaning@gmail.com</a>
       </div>
     </div>
     <div class="photo-wrap">
@@ -360,7 +360,7 @@ footer .legal{display:block}
       <ul class="ticks">
         <li><i>✓</i><p><b>We do house calls</b><span>No hauling couches or mattresses anywhere. We bring the equipment to you.</span></p></li>
         <li><i>✓</i><p><b>Healthier homes</b><span>Deep extraction lifts dust mites, allergens, stains and odours, not just surface dirt.</span></p></li>
-        <li><i>✓</i><p><b>Easy booking</b><span>Book online in two minutes or send us a WhatsApp. We confirm your time slot quickly.</span></p></li>
+        <li><i>✓</i><p><b>Easy booking</b><span>Book online in two minutes and get your quote by email. We confirm your time slot quickly.</span></p></li>
         <li><i>✓</i><p><b>Free quotes</b><span>Tell us what needs cleaning and we'll send you a clear price before we start.</span></p></li>
       </ul>
     </div>
@@ -368,7 +368,7 @@ footer .legal{display:block}
       <h3>How it works</h3>
       <ol>
         <li><p><b>Book online or WhatsApp</b><br>Pick the service, date and time that suits you.</p></li>
-        <li><p><b>Get your quote</b><br>We send your quote by email or WhatsApp and confirm the time.</p></li>
+        <li><p><b>Get your quote</b><br>We email you your quote and confirm the time.</p></li>
         <li><p><b>We arrive and clean</b><br>Our team comes to your door with everything needed.</p></li>
         <li><p><b>Enjoy a fresh space</b><br>Sit back and enjoy a cleaner, healthier home.</p></li>
       </ol>
@@ -380,11 +380,11 @@ footer .legal{display:block}
   <div class="wrap">
     <div>
       <h2>Book your clean</h2>
-      <p class="lead">Fill in the form and send it to us on WhatsApp or email. We'll send you a quote and confirm your time.</p>
+      <p class="lead">Fill in the form and your booking comes straight to us. We'll email you a quote and confirm your time.</p>
       <ul class="contact-list" id="contact">
         <li><a href="tel:+27722132477"><span class="ico"><svg width="22" height="22"><use href="#i-phone"/></svg></span><span>072 213 2477<small>Call us</small></span></a></li>
         <li><a href="https://wa.me/27731822502" target="_blank" rel="noopener"><span class="ico" style="background:var(--wa)"><svg width="24" height="24"><use href="#i-wa"/></svg></span><span>073 182 2502<small>WhatsApp</small></span></a></li>
-        <li><a href="mailto:pristineora@gmail.com"><span class="ico"><svg width="22" height="22"><use href="#i-mail"/></svg></span><span>pristineora@gmail.com<small>Email</small></span></a></li>
+        <li><a href="mailto:pristineoracleaning@gmail.com"><span class="ico"><svg width="22" height="22"><use href="#i-mail"/></svg></span><span>pristineoracleaning@gmail.com<small>Email</small></span></a></li>
         <li><a href="https://www.google.com/maps/search/?api=1&amp;query=10324+Ndlovu+Street+Tembisa" target="_blank" rel="noopener"><span class="ico"><svg width="22" height="22"><use href="#i-pin"/></svg></span><span>10324 Ndlovu Street, Tembisa<small>House calls in Tembisa and surrounding areas</small></span></a></li>
         <li><a href="#book"><span class="ico"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>07:00 to 18:00<small>7 days a week</small></span></a></li>
       </ul>
@@ -409,23 +409,23 @@ footer .legal{display:block}
           <div><label for="name">Your name *</label><input type="text" id="name" autocomplete="name" required></div>
           <div><label for="phone">Phone / WhatsApp *</label><input type="tel" id="phone" autocomplete="tel" placeholder="e.g. 082 123 4567" required></div>
         </div>
-        <div class="row2">
-          <div><label for="email">Email</label><input type="email" id="email" autocomplete="email" placeholder="For your quote"></div>
-          <div><label for="via">Send my quote by *</label><select id="via"><option>Email</option><option>WhatsApp</option><option>Both WhatsApp and email</option></select></div>
-        </div>
+        <div><label for="email">Email for your quote *</label><input type="email" id="email" autocomplete="email" placeholder="you@example.com" required></div>
         <p class="err" id="err" hidden></p>
-        <button class="btn btn-main" type="submit">Continue to send booking</button>
-        <p class="hint">Your booking goes straight to Pristine_ORA on WhatsApp or email. You'll get a quote before anything is confirmed. Nothing is charged online.</p>
+        <button class="btn btn-main" type="submit" id="sendBtn">Send booking request</button>
+        <p class="hint">Your booking goes straight to Pristine_ORA by email, and your quote is emailed back to you before anything is confirmed. Nothing is charged online.</p>
       </form>
       <div class="done" id="done" hidden>
-        <h3>Almost done: send your booking</h3>
-        <p>Tap a button below to send this booking to us. We'll reply with your quote and confirm the time. Photos of the items help us quote faster, so feel free to add them on WhatsApp.</p>
+        <h3>Thank you, your booking request has been sent</h3>
+        <p>We'll email your quote to <b id="doneEmail"></b> and confirm your time. Please check your spam folder if you don't see it.</p>
         <pre id="summary"></pre>
-        <div class="cta">
-          <a class="btn btn-wa" id="sendWa" href="#" target="_blank" rel="noopener"><svg width="20" height="20"><use href="#i-wa"/></svg>Send on WhatsApp</a>
-          <a class="btn btn-ghost" id="sendMail" href="#"><svg width="20" height="20"><use href="#i-mail"/></svg>Send by email</a>
-        </div>
-        <p class="hint">If the buttons don't open, WhatsApp the text above to 073 182 2502 or email pristineora@gmail.com.</p>
+        <button class="btn btn-ghost" type="button" id="newBtn">Make another booking</button>
+      </div>
+      <div class="done" id="fail" hidden>
+        <h3>We couldn't send your booking automatically</h3>
+        <p>Please tap below to send it by email instead. We'll reply with your quote.</p>
+        <pre id="failSummary"></pre>
+        <div class="cta"><a class="btn btn-main" id="sendMail" href="#"><svg width="20" height="20"><use href="#i-mail"/></svg>Send by email</a></div>
+        <p class="hint">If that doesn't open, email the text above to pristineoracleaning@gmail.com.</p>
         <button class="btn btn-ghost" type="button" id="editBtn">Edit booking</button>
       </div>
     </div>
@@ -437,8 +437,8 @@ footer .legal{display:block}
     <h2>Free quote for every job</h2>
     <p class="lead">Every couch, carpet and driveway is different, so we price each job on its own. There's no charge for a quote.</p>
     <div class="qgrid">
-      <div class="q"><b>1</b><h3>Book online</h3><p>Choose the services, date, time and address. Add photos on WhatsApp if you can.</p></div>
-      <div class="q"><b>2</b><h3>Get your quote</h3><p>We email or WhatsApp you a price and payment details, usually the same day.</p></div>
+      <div class="q"><b>1</b><h3>Book online</h3><p>Choose the services, date, time and address. You can also WhatsApp us photos of the items.</p></div>
+      <div class="q"><b>2</b><h3>Get your quote</h3><p>We email you a price and payment details, usually the same day.</p></div>
       <div class="q"><b>3</b><h3>Confirm and relax</h3><p>Reply to accept and we'll arrive at the agreed time with everything we need.</p></div>
     </div>
   </div>
@@ -521,7 +521,7 @@ footer .legal{display:block}
       <ul>
         <li><a href="tel:+27722132477">Call 072 213 2477</a></li>
         <li><a href="https://wa.me/27731822502" target="_blank" rel="noopener">WhatsApp 073 182 2502</a></li>
-        <li><a href="mailto:pristineora@gmail.com">pristineora@gmail.com</a></li>
+        <li><a href="mailto:pristineoracleaning@gmail.com">pristineoracleaning@gmail.com</a></li>
         <li>10324 Ndlovu Street, Tembisa</li>
         <li>7 days a week, 07:00 to 18:00</li>
       </ul>
@@ -546,7 +546,7 @@ footer .legal{display:block}
 {
   // ===== EDIT: business settings =====
   const WA = '27731822502';           // WhatsApp number in international format, no +
-  const EMAIL = 'pristineora@gmail.com';
+  const EMAIL = 'pristineoracleaning@gmail.com';
   const CLOSED_DAYS = [];              // days with no bookings, e.g. [0] for Sunday (0 = Sunday ... 6 = Saturday)
   const SERVICES = [
     {id:'carpets',  name:'Carpet cleaning',   img:'images/carpet.jpg',   text:'Removes dirt, stains and odours from carpets and rugs.'},
@@ -600,7 +600,7 @@ footer .legal{display:block}
   $('#yr').textContent = d.getFullYear();
 
   // Booking
-  const form = $('#bookForm'), done = $('#done'), err = $('#err');
+  const form = $('#bookForm'), done = $('#done'), fail = $('#fail'), err = $('#err');
   form.addEventListener('submit', e => {
     e.preventDefault();
     const picked = [...form.querySelectorAll('input[name=svc]:checked')].map(i => SERVICES.find(s => s.id === i.value).name);
@@ -614,7 +614,7 @@ footer .legal{display:block}
     if (!v('address')) missing.push('your address');
     if (!v('name')) missing.push('your name');
     if (v('phone').replace(/\D/g,'').length < 9) missing.push('a valid phone number');
-    if (/email/i.test(v('via')) && !/^\S+@\S+\.\S+$/.test(v('email'))) missing.push('your email address for the quote (or choose WhatsApp)');
+    if (!/^\S+@\S+\.\S+$/.test(v('email'))) missing.push('a valid email address for your quote');
     if (missing.length) { err.textContent = 'Please add ' + missing.join(', ') + '.'; err.hidden = false; return; }
     err.hidden = true;
     const [y,m,dd] = v('date').split('-').map(Number);
@@ -628,16 +628,32 @@ footer .legal{display:block}
       'Address: ' + v('address'),
       'Name: ' + v('name'),
       'Phone: ' + v('phone'),
-      v('email') ? 'Email: ' + v('email') : '',
-      'Send quote by: ' + v('via')
+      'Email: ' + v('email')
     ].filter(Boolean).join('\n');
-    $('#summary').textContent = msg;
-    $('#sendWa').href = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
-    $('#sendMail').href = `mailto:${EMAIL}?subject=${encodeURIComponent('Booking request: ' + picked.join(', ') + ' on ' + nice)}&body=${encodeURIComponent(msg)}`;
-    form.hidden = true; done.hidden = false;
-    done.scrollIntoView({block:'nearest'});
+    const subject = 'New booking: ' + picked.join(', ') + ' on ' + nice;
+    const showFail = () => {
+      $('#failSummary').textContent = msg;
+      $('#sendMail').href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(msg)}`;
+      form.hidden = true; fail.hidden = false; fail.scrollIntoView({block:'nearest'});
+    };
+    const btn = $('#sendBtn'); btn.disabled = true; btn.textContent = 'Sending...';
+    // Sends the booking to the owner's inbox via FormSubmit (free, no server needed)
+    fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+      body: JSON.stringify({
+        _subject: subject, _template: 'table', _captcha: 'false', _replyto: v('email'),
+        Services: picked.join(', '), Details: v('details') || '-', Date: nice, Time: v('time'),
+        Address: v('address'), Name: v('name'), Phone: v('phone'), email: v('email')
+      })
+    }).then(r => r.json()).then(j => {
+      if (String(j.success) !== 'true') throw new Error(j.message || 'failed');
+      $('#summary').textContent = msg; $('#doneEmail').textContent = v('email');
+      form.hidden = true; done.hidden = false; done.scrollIntoView({block:'nearest'});
+    }).catch(showFail).finally(() => { btn.disabled = false; btn.textContent = 'Send booking request'; });
   });
-  $('#editBtn').addEventListener('click', () => { done.hidden = true; form.hidden = false; });
+  $('#newBtn').addEventListener('click', () => { form.reset(); done.hidden = true; form.hidden = false; });
+  $('#editBtn').addEventListener('click', () => { fail.hidden = true; form.hidden = false; });
 
   // Before/after sliders
   document.querySelectorAll('.ba').forEach(f => {
