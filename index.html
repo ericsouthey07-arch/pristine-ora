@@ -547,6 +547,8 @@ footer .legal{display:block}
   // ===== EDIT: business settings =====
   const WA = '27731822502';           // WhatsApp number in international format, no +
   const EMAIL = 'pristineoracleaning@gmail.com';
+  // Web3Forms access key for pristineoracleaning@gmail.com (free from web3forms.com). Bookings are emailed through it.
+  const WEB3FORMS_KEY = '';
   const CLOSED_DAYS = [];              // days with no bookings, e.g. [0] for Sunday (0 = Sunday ... 6 = Saturday)
   const SERVICES = [
     {id:'carpets',  name:'Carpet cleaning',   img:'images/carpet.jpg',   text:'Removes dirt, stains and odours from carpets and rugs.'},
@@ -637,20 +639,22 @@ footer .legal{display:block}
       form.hidden = true; fail.hidden = false; fail.scrollIntoView({block:'nearest'});
     };
     const btn = $('#sendBtn'); btn.disabled = true; btn.textContent = 'Sending...';
-    // Sends the booking to the owner's inbox via FormSubmit (free, no server needed)
-    fetch(`https://formsubmit.co/ajax/${EMAIL}`, {
-      method: 'POST',
+    // Sends the booking to the owner's inbox: Web3Forms when a key is set, FormSubmit otherwise
+    const fields = {Services: picked.join(', '), Details: v('details') || '-', Date: nice, Time: v('time'),
+      Address: v('address'), Name: v('name'), Phone: v('phone'), email: v('email')};
+    const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 20000);
+    const req = WEB3FORMS_KEY
+      ? ['https://api.web3forms.com/submit', {access_key: WEB3FORMS_KEY, subject: subject, from_name: 'Pristine_ORA website', replyto: v('email'), ...fields}]
+      : [`https://formsubmit.co/ajax/${EMAIL}`, {_subject: subject, _template: 'table', _captcha: 'false', _replyto: v('email'), ...fields}];
+    fetch(req[0], {
+      method: 'POST', signal: ctl.signal,
       headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-      body: JSON.stringify({
-        _subject: subject, _template: 'table', _captcha: 'false', _replyto: v('email'),
-        Services: picked.join(', '), Details: v('details') || '-', Date: nice, Time: v('time'),
-        Address: v('address'), Name: v('name'), Phone: v('phone'), email: v('email')
-      })
+      body: JSON.stringify(req[1])
     }).then(r => r.json()).then(j => {
       if (String(j.success) !== 'true') throw new Error(j.message || 'failed');
       $('#summary').textContent = msg; $('#doneEmail').textContent = v('email');
       form.hidden = true; done.hidden = false; done.scrollIntoView({block:'nearest'});
-    }).catch(showFail).finally(() => { btn.disabled = false; btn.textContent = 'Send booking request'; });
+    }).catch(showFail).finally(() => { clearTimeout(timer); btn.disabled = false; btn.textContent = 'Send booking request'; });
   });
   $('#newBtn').addEventListener('click', () => { form.reset(); done.hidden = true; form.hidden = false; });
   $('#editBtn').addEventListener('click', () => { fail.hidden = true; form.hidden = false; });
