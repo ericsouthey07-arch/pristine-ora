@@ -8,9 +8,7 @@ A one-page, mobile-first website. No database or server needed, so it can be hos
 - `sitemap.xml`, `robots.txt`: help Google find and index the site.
 
 ## How bookings work
-The customer picks services, a date, a time slot, their address, name, phone and email, then taps "Send booking request". The site sends the booking straight to pristineoracleaning@gmail.com through FormSubmit (formsubmit.co, free, no server). The email's reply-to is the customer, so pressing Reply in Gmail sends the quote straight to them. If the send fails, the customer is shown a "Send by email" button instead.
-
-**One-time activation:** the first booking sent from the live site makes FormSubmit email pristineoracleaning@gmail.com an "Activate Form" link. Until that link is clicked, bookings are not delivered. After activation, FormSubmit may offer a random alias for the email address; it can replace the address in the fetch URL in index.html to hide it from spam bots.
+The customer fills in the form and taps "Send booking request". The site sends the booking to pristineoracleaning@gmail.com through Web3Forms (web3forms.com, free tier 250 submissions/month). The access key is WEB3FORMS_KEY in index.html; it is meant to be public. The email's reply-to is the customer, so pressing Reply in Gmail emails the quote straight to them. If sending fails or takes over 20 seconds, the customer gets a "Send by email" button instead. (FormSubmit was used first but stopped responding on 6 Dec 2026; it is only used if WEB3FORMS_KEY is empty.)
 
 ## Confirmed details (4 Dec 2026)
 - Address: 10324 Ndlovu Street, Tembisa (Gauteng). Hours 07:00 to 18:00, 7 days a week.
