@@ -27,7 +27,7 @@ The panel on the right of Google results (address, reviews, phone, website) come
 3. **Verify it** (Google usually asks for a short video of the business, equipment, or branded vehicle, or a phone/email code).
 4. **Keep name, phone and area identical everywhere**. (website, Google, Facebook, directories). Use 072 213 2477 as the main number.
 5. **Add photos, hours, services and the website link** to the profile.
-6. **Collect reviews.** Copy the profile's "Ask for reviews" link into the `Leave a Google review` button on the site, and send it to every happy customer on WhatsApp.
+6. **Collect reviews.** The `Leave a Google review` button on the site opens the profile's review form. Send the same link to every happy customer on WhatsApp: https://search.google.com/local/writereview?placeid=ChIJ4-UtEjHE-a8R7_tHzlSnXls
 7. **Submit the site to Google Search Console** and send it `sitemap.xml`.
 8. Optional: list the business on free SA directories (e.g. Facebook page, Yellow Pages SA, Snupit, Bark) with the same details.
 
